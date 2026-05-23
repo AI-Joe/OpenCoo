@@ -1,0 +1,6 @@
+{
+  "run_id": "20260522T153059Z",
+  "fixture": "/Users/jlbrmn/go/src/github.com/AI-Joe/coo/fixtures/e2e-imessage-feedback-loop.json",
+  "base_url": "http://127.0.0.1:8080",
+  "started_at": "2026-05-22T15:30:59Z"
+}

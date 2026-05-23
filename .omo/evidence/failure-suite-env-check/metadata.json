@@ -1,0 +1,10 @@
+{
+  "run_id": "env-check",
+  "fixture": "/Users/jlbrmn/go/src/github.com/AI-Joe/coo/fixtures/failure-suite.json",
+  "base_url": "http://127.0.0.1:9",
+  "hermes_base_url": "",
+  "imessage_sender": "+15555550100",
+  "provider_health_url": "http://127.0.0.1:9/healthz",
+  "unavailable_url": "http://127.0.0.1:9/healthz",
+  "started_at": "2026-05-23T03:55:29Z"
+}

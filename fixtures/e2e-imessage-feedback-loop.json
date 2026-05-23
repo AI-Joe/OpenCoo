@@ -1,0 +1,28 @@
+{
+  "name": "imessage-to-feedback-loop",
+  "description": "Golden-path QA fixture for simulating an allowed caregiver iMessage, upload link creation, clip upload, review rendering, and feedback submission.",
+  "caregiver": {
+    "id": "qa-caregiver-1",
+    "imessage_sender": "+15555550100"
+  },
+  "upload": {
+    "id": "qa-upload-1",
+    "file": "fixtures/media/qa-baby-monitor-sample.mp4",
+    "content_type": "video/mp4"
+  },
+  "review": {
+    "summary": "QA fixture: short fussing event detected, no emergency indicators.",
+    "code": "QA-ALERT-001"
+  },
+  "feedback": {
+    "code": "QA-ALERT-001",
+    "note": "QA caregiver confirms the alert was helpful. Baby settled after feeding."
+  },
+  "expected": {
+    "health_status": 200,
+    "upload_link_status": 201,
+    "upload_status": 201,
+    "review_status": 200,
+    "feedback_status": 201
+  }
+}

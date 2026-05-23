@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Upload clip</title>
+</head>
+<body>
+  <main>
+    <h1>Upload clip</h1>
+    <form action="/upload" method="post" enctype="multipart/form-data">
+      <input type="hidden" name="token" value="{{.Token}}">
+      <label for="file">Choose a video or audio clip</label>
+      <input id="file" name="file" type="file" required>
+      <button type="submit">Upload</button>
+    </form>
+  </main>
+</body>
+</html>

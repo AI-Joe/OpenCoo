@@ -1,0 +1,1 @@
+not-run: set BIMP_HERMES_BASE_URL and BIMP_HERMES_SHARED_SECRET to execute the live Hermes invalid-sender case. Fixture expectation is HTTP 403 with "sender not allowed".

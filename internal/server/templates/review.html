@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Review clip</title>
+</head>
+<body>
+  <main>
+    <h1>Review summary</h1>
+    <p>{{.Summary}}</p>
+    <form action="/feedback/{{.FeedbackToken}}" method="post">
+      <button type="submit" name="code" value="helpful">Helpful</button>
+      <button type="submit" name="code" value="not_helpful">Not helpful</button>
+    </form>
+  </main>
+</body>
+</html>

@@ -1,0 +1,6 @@
+- main [ref=e2]:
+  - heading "Upload clip" [level=1] [ref=e3]
+  - generic [ref=e4]:
+    - text: Choose a video or audio clip
+    - button "Choose a video or audio clip" [ref=e5]
+    - button "Upload" [ref=e6]

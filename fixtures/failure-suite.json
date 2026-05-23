@@ -1,0 +1,50 @@
+{
+  "name": "required-negative-paths",
+  "description": "Failure QA fixture for invalid sender, expired token, unsupported file, provider failure, and backend unavailable evidence.",
+  "cases": [
+    {
+      "id": "invalid-sender",
+      "description": "Hermes rejects an iMessage sender outside BIMP_ALLOWED_IMESSAGE_HANDLES.",
+      "method": "POST",
+      "path": "/commands",
+      "headers": {
+        "X-Hermes-Secret": "${BIMP_HERMES_SHARED_SECRET}",
+        "X-IMessage-Sender": "+15555550999",
+        "Content-Type": "application/json"
+      },
+      "body": {"command": "HELP"},
+      "expected_status": 403,
+      "expected_body_contains": "sender not allowed"
+    },
+    {
+      "id": "expired-token",
+      "description": "Backend rejects an expired upload token before accepting media.",
+      "method": "POST",
+      "path": "/upload",
+      "file": "fixtures/media/qa-baby-monitor-sample.mp4",
+      "content_type": "video/mp4",
+      "expected_status": 401,
+      "expected_body_contains": "token expired"
+    },
+    {
+      "id": "unsupported-file",
+      "description": "Backend rejects a text attachment as unsupported media.",
+      "method": "POST",
+      "path": "/upload",
+      "file": "fixtures/media/unsupported-note.txt",
+      "content_type": "text/plain",
+      "expected_status": 400,
+      "expected_body_contains": "unsupported media type"
+    },
+    {
+      "id": "provider-failure",
+      "description": "Inference provider or provider stub is unreachable/unhealthy and the failure is captured.",
+      "expected_status": "non-2xx-or-connection-error"
+    },
+    {
+      "id": "backend-unavailable",
+      "description": "Backend health check fails when pointed at an unavailable endpoint.",
+      "expected_status": "connection-error"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+not-run: set BIMP_POSTGRES_DSN to execute this self-contained case. The script creates a valid upload token through /upload-links, expires its token_records row, then expects /upload to return HTTP 401 with "token expired".

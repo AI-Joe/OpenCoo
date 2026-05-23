@@ -1,0 +1,1 @@
+QA fixture media placeholder for local E2E upload validation. The backend validates the declared multipart content type and filename extension; replace with a real short MP4 clip for production QA evidence.

@@ -1,0 +1,6 @@
+- main [ref=e2]:
+  - heading "Review summary" [level=1] [ref=e3]
+  - paragraph [ref=e4]: Everything looks calm.
+  - generic [ref=e5]:
+    - button "Helpful" [ref=e6]
+    - button "Not helpful" [ref=e7]
